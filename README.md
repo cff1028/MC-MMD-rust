@@ -1,4 +1,4 @@
-# MC-MMD-rust
+# MC-MMD-rust (项目已迁移至[cff1028/MMD-Skin](https://github.com/cff1028/MMD-Skin))
 
 在 Minecraft 1.21.4 中实现 MMD（MikuMikuDance）/ VRM 模型渲染、动画、物理模拟和 Vivecraft VR 交互的 Mod，支持 Fabric 与 NeoForge。
 
